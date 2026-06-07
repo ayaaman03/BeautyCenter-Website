@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تأكيد الحجز والدفع الآمن | ماجيك</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo"> ماجيك للتجميل</a>
+            <div class="menu-toggle" id="mobile-menu"><i class="fas fa-bars"></i></div>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="services.html">خدماتنا</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+                <li><a href="checkout.html" class="active cart-link"> قائمة الحجوزات</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="checkout-container">
+        <div class="checkout-form">
+            <h2><i class="fas fa-calendar-alt"></i> معلومات حجز الموعد</h2>
+            <form id="payment-form">
+                <div class="form-group">
+                    <input type="text" placeholder="الاسم الكامل للعميلة" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="البريد الإلكتروني لتأكيد الموعد" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="رقم الهاتف للتواصل والواتساب" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" placeholder="التاريخ والوقت المفضّل للجلسة (مثال: الإثنين 4 مساءً)" required>
+                </div>
+
+                <h2 style="margin-top: 30px;"><i class="fas fa-credit-card"></i> عربون تأكيد الحجز الآمن</h2>
+                <div class="form-group">
+                    <input type="text" placeholder="رقم البطاقة الائتمانية (16 رقم)" maxlength="16" required>
+                </div>
+                <div class="card-expiry">
+                    <input type="text" placeholder="MM/YY" maxlength="5" required>
+                    <input type="text" placeholder="CVV" maxlength="3" required>
+                </div>
+
+                <button type="submit" class="btn pay-btn">تأكيد حجز الجلسات والدفع الآمن </button>
+            </form>
+        </div>
+
+        <div class="order-summary">
+            <h2>الخدمات المختارة</h2>
+            <div id="cart-items-list">
+                <p style="color: #888; text-align: center; padding: 20px;"> لم تختاري أي خدمة بعد!</p>
+            </div>
+            <hr style="margin: 20px 0; border: 0; border-top: 1px solid #f3e5e5;">
+            <div class="summary-total">
+                <strong>الإجمالي المطلوب:</strong>
+                <span id="total-price-display">0$</span>
+            </div>
+            <button class="btn clear-cart-btn" id="clear-cart" style="background-color: #e63946; margin-top: 25px; width: 100%; padding: 10px; border-radius: 20px;">إلغاء الحجوزات الحالية</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 مركز ماجيك للتجميل. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
